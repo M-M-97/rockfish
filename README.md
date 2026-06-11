@@ -1,8 +1,8 @@
-# PebbleChess
+# Rockfish
 
 A microscopic chess engine that barely knows what it's doing.
 
-PebbleChess is a deliberately tiny and obscure chess engine written in Python. It uses a simple minimax search, material counting, and a tiny amount of center-control evaluation. No opening book, no transposition tables, no alpha-beta pruning, and absolutely no grandmaster aspirations.
+Rockfish is a deliberately tiny and obscure chess engine written in Python. It uses a simple minimax search, material counting, and a tiny amount of center-control evaluation. No opening book, no transposition tables, no alpha-beta pruning, and absolutely no grandmaster aspirations.
 
 ## Features
 
@@ -11,9 +11,8 @@ PebbleChess is a deliberately tiny and obscure chess engine written in Python. I
 * Center control evaluation
 * Minimax search
 * Tiny codebase
-* Questionable strategic decisions
 
-## What PebbleChess Does Not Have
+## What Rockfish Does Not Have
 
 * Alpha-beta pruning
 * Transposition tables
@@ -21,8 +20,6 @@ PebbleChess is a deliberately tiny and obscure chess engine written in Python. I
 * Quiescence search
 * Opening books
 * Endgame tablebases
-* Positional understanding
-* Self-respect
 
 ## Installation
 
@@ -35,21 +32,21 @@ pip install chess
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/PebbleChess.git
-cd PebbleChess
+git clone https://github.com/username/Rockfish.git
+cd Rockfish
 ```
 
 ## Running
 
 ```bash
-python PebbleChess.py
+python Rockfish.py
 ```
 
 The engine will play moves automatically until the game ends.
 
 ## Evaluation Function
 
-PebbleChess evaluates positions using:
+Rockfish evaluates positions using:
 
 ### Material
 
@@ -77,15 +74,12 @@ Estimated playing strength:
 
 * Approximately 300–700 Elo
 * Strong enough to play legal chess
-* Weak enough to make historians question the evolution of intelligence
 
 ## Design Philosophy
 
 Most engines attempt to find the best move.
 
-PebbleChess attempts to find a move.
-
-This distinction is important.
+Rockfish attempts to find a move.
 
 ## Example Output
 
@@ -111,10 +105,9 @@ Possible future improvements:
 * Move ordering
 * Opening knowledge
 * Basic tactical awareness
-* Consciousness
 
 ## License
 
-Do whatever you want with it.
+Do whatever you want with it. But do inform me of what you plan on doing please.
 
-If PebbleChess accidentally defeats Stockfish, please open an issue immediately.
+If Rockfish accidentally defeats Stockfish, please open an issue immediately please.
